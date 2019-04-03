@@ -10,24 +10,23 @@ Following are the steps to run code on your own code: -
                 local 
             if it is not installed otherwise you can skip this step and go ahead.
 
-            * Visit the link "[Python Installation](https://www.python.org/)"
-
-            * Go to the "_**Downloads**_" tab on the web page and install python according to your operating system 
+* Visit the link "[Python Installation](https://www.python.org/)"
+* Go to the "_**Downloads**_" tab on the web page and install python according to your operating system 
               installed in your computer/laptop/desktop.
 
 **Step - 2** : - Follow below steps to confirm python installation.
 
-             **For Windows** : - 
-*                            press "windows + r"
-*                            type "cmd" in the pop up and press "enter"
-*                            A black terminal will open up. Type "python -v".
-*                            If it is showing the version which you have installed the python is correctly installed in 
-                             your 
-*                            local otherwise there is problem while installation.Then try to uninstall it and install it 
-                             again.
+**For Windows** : - 
+* Press "windows + r"
+* Type "cmd" in the pop up and press "enter"
+* A black terminal will open up. Type "python -v".
+* If it is showing the version which you have installed the python is correctly installed in 
+  your 
+* Local otherwise there is problem while installation.Then try to uninstall it and install it 
+  again.
 
 
-             **For Linux **: -
+**For Linux **: -
 * open terminal by clicking on the icon from the menu list on the left side.
 * run command "python -v" and check for the correct installed python.
 
@@ -41,17 +40,15 @@ Following are the steps to run code on your own code: -
 
 **Step - 4** : -  Now, go to the particular data_structure folder by using cd command and run main.py by using command 
                  "python 
-              * main.py" and hit enter.
-              * The result will be shown on the output terminal and if you want to run code on your data the open main.py 
-                using your favourite IDE or Editor like _**notepad , notepad++ , sublime , vscode , vim , tiny vim , pycharm**_               
-                etc and edit the data which you want, then save file and run it.                 
+* main.py" and hit enter.
+* The result will be shown on the output terminal and if you want to run code on your data the open main.py 
+  using your favourite IDE or Editor like _**notepad , notepad++ , sublime , vscode , vim , tiny vim , pycharm**_               
+  etc and edit the data which you want, then save file and run it.  
+               
 
 
 
- 
-                           
-
-             
+                                                   # ALL THE BEST!!!!!!!
 
  
 
