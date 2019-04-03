@@ -39,8 +39,8 @@ Following are the steps to run code on your own code: -
   enter. 
 
 **Step - 4** : -  Now, go to the particular data_structure folder by using cd command and run main.py by using command 
-                 "python 
-* main.py" and hit enter.
+                  
+* "python main.py" and hit enter.
 * The result will be shown on the output terminal and if you want to run code on your data the open main.py 
   using your favourite IDE or Editor like _**notepad , notepad++ , sublime , vscode , vim , tiny vim , pycharm**_               
   etc and edit the data which you want, then save file and run it.  
