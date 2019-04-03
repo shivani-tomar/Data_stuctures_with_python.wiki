@@ -1,6 +1,6 @@
 # Welcome to the Data_stuctures_with_python wiki!
 
-"_**Data_structures_with_python**_" is a repository which consist of implementation of all the data structures using python language in as very > _simple coding style_, > _easy to understand_ and > _easy to run_. You can easily manipulate data and run codes on your own data.
+"_**Data_structures_with_python**_" is a repository which consist of implementation of all the data structures using python language in as very _simple coding style_, _easy to understand_ and _easy to run_. You can easily manipulate data and run codes on your own data.
 
 
 
@@ -26,11 +26,11 @@ Following are the steps to run code on your own code: -
   again.
 
 
-**For Linux **: -
+**For Linux ** : -
 * open terminal by clicking on the icon from the menu list on the left side.
 * run command "python -v" and check for the correct installed python.
 
-**Step - 3 **:- Clone this repository or download it in the targeted folder in which you want to do it by git clone 
+**Step - 3 ** :- Clone this repository or download it in the targeted folder in which you want to do it by git clone 
                 command. Follow below commands:-
 
 * Suppose there is a folder "alex" in which you want to clone the repository. 
@@ -48,7 +48,7 @@ Following are the steps to run code on your own code: -
 
 
 
-                                                   # ALL THE BEST!!!!!!!
+                                             # ALL THE BEST!!!!!!!
 
  
 
